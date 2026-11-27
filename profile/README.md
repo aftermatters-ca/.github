@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aftermatters-ca/.github/main/profile/assets/aftermatters-logo-light.svg">
-  <img src="https://raw.githubusercontent.com/aftermatters-ca/.github/main/profile/assets/aftermatters-logo.svg" alt="AfterMatters" width="220">
+  <img src="https://raw.githubusercontent.com/aftermatters-ca/.github/main/profile/assets/aftermatters-logo.svg" alt="AfterMatters" width="140">
 </picture>
 
 The practical, human way to be ready.

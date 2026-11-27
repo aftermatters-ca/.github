@@ -1,4 +1,7 @@
-# AfterMatters
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/aftermatters-logo-light.svg">
+  <img src="assets/aftermatters-logo.svg" alt="AfterMatters" width="220">
+</picture>
 
 The practical, human way to be ready.
 
